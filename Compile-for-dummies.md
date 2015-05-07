@@ -7,7 +7,7 @@ Though developers can use several tools for compiling JDemetra+, Netbeans is the
 
 The Java JDK (1.7.45 or higher) and the Netbeans ide (8.0.1 or higher) can be downloaded and installed separately (JDK before Netbeans). We provide below a link for a common installation of the JDK and of Netbeans.
 
-![JDK and Netbeans link](./Images\download1.png)
+![JDK and Netbeans link](./images/download1.png)
 
 #####Step 2. Download the source code of JDemetra+
 
@@ -15,25 +15,25 @@ JDemetra+ is split into two main parts. The first one (jdemetra-core) contains t
 
 The two parts must be downloaded and unzipped (in a folder called JD+_2 in our example). See below.
  
-![JDemetra link](./Images/download2.png)
+![JDemetra link](./images/download2.png)
 
 
 #####Step 3. Open the projects with Netbeans
 
 In Netbeans, open the two projects (File -> Open Projects... menu item).
 
-![Projects](./Images/projects.png)
+![Projects](./images/projects.png)
 
 #####Step 4. Build JDemetra+
 
 Build JDemetra+ and then NbDemetra-Parent. You should have access to the internet for building the software the first time (many dependencies will be automatically downloaded).
 
-![Build](./Images/build.png)
+![Build](./images/build.png)
 
 #####Step 5. Run JDemetra+
 
 The main application is NbDemetra. Double click on it to open it.
 
-![NbDemetra](./Images/nbdemetra.png)
+![NbDemetra](./images/nbdemetra.png)
 
 and run it through (for instance) the menu item Run -> Run Project (NbDemetra).
