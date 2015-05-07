@@ -7,7 +7,7 @@ Though developers can use several tools for compiling JDemetra+, Netbeans is the
 
 The Java JDK (1.7.45 or higher) and the Netbeans ide (8.0.1 or higher) can be downloaded and installed separately (JDK before Netbeans). We provide below a link for a common installation of the JDK and of Netbeans.
 
-![JDK and Netbeans link](./images/download1.png)
+![JDK and Netbeans link](./Images/download1.png)
 
 #####Step 2. Download the source code of JDemetra+
 
