@@ -20,7 +20,7 @@ The two parts must be downloaded and unzipped (in a folder called JD+_2 in our e
 
 #####Step 3. Open the projects with Netbeans
 
-In Netbeans, open the two projects (File -> Open Projects... menu item).
+In Netbeans, open the two projects (_File -> Open Projects..._ menu item).
 
 ![Projects](./Images/projects.png)
 
@@ -36,4 +36,4 @@ The main application is NbDemetra. Double click on it to open it.
 
 ![NbDemetra](./Images/nbdemetra.png)
 
-and run it through (for instance) the menu item Run -> Run Project (NbDemetra).
+and run it through (for instance) the menu item _Run -> Run Project (NbDemetra)_.
